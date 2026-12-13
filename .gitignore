@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Maven build outputs & local caches
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Local database / runtime artifacts (if using file-backed DBs locally)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+data/
+
+# IDE & editor files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
